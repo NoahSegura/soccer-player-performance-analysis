@@ -110,14 +110,29 @@ ISAR GitHub Repository
 
 ## Project Visualizations
 
+These visualizations highlight key findings from the 2023–2024 Premier League player performance analysis.
+
 ### 1. Top 15 Attacking Players
-![Top Attacking Players](visualizations/top_attacking_players(1).png)
+
+Ranks the most productive attacking players by goals and assists per 90 minutes.
+
+![Top 15 Attacking Players](visualizations/top_attacking_players.png)
 
 ### 2. Expected Goals vs. Actual Goals
-![Expected vs Actual Goals](visualizations/expected_vs_actual_goals(1).png)
+
+Compares players' expected goals with their actual goals scored.
+
+![Expected Goals vs Actual Goals](visualizations/expected_vs_actual_goals.png)
 
 ### 3. Progressive Carries vs. Attacking Output
-![Progressive Carries](visualizations/progressive_carries_vs_output(1).png)
+
+Examines the relationship between progressive carries and goal contributions per 90 minutes.
+
+![Progressive Carries vs Attacking Output](visualizations/progressive_carries_vs_output.png)
 
 ### 4. Scouting Indicators and Attacking Performance
-![Scouting Indicators](visualizations/scouting_indicators_correlation(1).png)
+
+Displays the Spearman correlations between selected performance indicators and goal contributions per 90 minutes.
+
+![Scouting Indicators Correlation](visualizations/scouting_indicators_correlation.png)
+
