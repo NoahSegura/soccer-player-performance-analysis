@@ -9,6 +9,18 @@ Business Question
 
 Which statistical performance indicators best distinguish highly productive attacking soccer players, and how can clubs use these indicators to improve player recruitment?
 
+Stakeholders
+
+The primary stakeholders for this analysis are professional soccer club recruitment departments, scouting analysts, sporting directors, and coaching staff. These individuals can use the findings to compare attacking players, identify potential recruitment targets, and evaluate player performance beyond traditional statistics.
+
+ROCCC
+
+Reliable: Data comes from FBref and is accessed through the ISAR R package.
+Original: The data is collected from an existing football statistics source, not personally collected.
+Comprehensive: Includes player statistics such as goals, assists, expected goals, expected assists, and progressive actions, but does not capture every aspect of performance.
+Current: Covers the 2023–24 season, so it is not the most recent season.
+Cited: Include your FBref, ISAR package, and ISAR GitHub source links.
+
 Dataset
 
 League: English Premier League
