@@ -108,3 +108,20 @@ ISAR R Package
 
 ISAR GitHub Repository
 
+## Project Visualizations
+
+### 1. Top 15 Attacking Players
+
+![Top Attacking Players](visualizations/top_attacking_players%20%281%29.png)
+
+### 2. Expected Goals vs. Actual Goals
+
+![Expected vs Actual Goals](visualizations/expected_vs_actual_goals%20%281%29.png)
+
+### 3. Progressive Carries vs. Attacking Output
+
+![Progressive Carries](visualizations/progressive_carries_vs_output%20%281%29.png)
+
+### 4. Scouting Indicators and Attacking Performance
+
+![Scouting Indicators](visualizations/scouting_indicators_correlation%20%281%29.png)
