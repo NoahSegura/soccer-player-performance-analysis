@@ -1,3 +1,4 @@
+![Soccer Analytics Banner](project-banner.png)
 Soccer Player Performance & Scouting Analytics
 
 Project Overview
