@@ -123,18 +123,18 @@ ISAR GitHub Repository
 
 ## Project Visualizations
 
-### 1. Top 15 Attacking Players
+### 1. Top 15 Attacking Players- Ranks the Premier League's top 15 attacking players based on goals and assists per 90 minutes, highlighting the most productive players.
 
 ![Top Attacking Players](visualizations/top_attacking_players%20%281%29.png)
 
-### 2. Expected Goals vs. Actual Goals
+### 2. Expected Goals vs. Actual Goals- Compares players' expected goals (xG) with their actual goals to identify players who scored above or below their expected output.
 
 ![Expected vs Actual Goals](visualizations/expected_vs_actual_goals%20%281%29.png)
 
-### 3. Progressive Carries vs. Attacking Output
+### 3. Progressive Carries vs. Attacking Output- Examines the relationship between progressive carries and goal contributions per 90 minutes to explore how ball progression relates to attacking production.
 
 ![Progressive Carries](visualizations/progressive_carries_vs_output%20%281%29.png)
 
-### 4. Scouting Indicators and Attacking Performance
+### 4. Scouting Indicators and Attacking Performance- Compares the correlation between key performance indicators and goal contributions, identifying which statistics have the strongest relationships with attacking output.
 
 ![Scouting Indicators](visualizations/scouting_indicators_correlation%20%281%29.png)
